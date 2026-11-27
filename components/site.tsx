@@ -3,6 +3,7 @@ import Link from "next/link";
 const navigation = [
   ["Home", "/"],
   ["Menu", "/menu"],
+  ["Order", "/order"],
   ["About", "/about"],
   ["FAQs", "/faqs"],
   ["Visit", "/visit"],
